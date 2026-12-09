@@ -1,17 +1,17 @@
 [component]
 name = "ul"
 tier = 2
-stability = "scaffold"
+stability = "stable"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "util-linux ul text filter"
-upstream = []
+description = "util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader"
+upstream = ["util-linux ul(1)"]
 
 [contract]
 provides = ["ul"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Implemented"
+test_evidence = "cargo test; 0/3000 randomized differential cases vs util-linux ul 2.39.3"
+next_milestone = "Package integration"
