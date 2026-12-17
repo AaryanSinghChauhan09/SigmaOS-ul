@@ -20,3 +20,7 @@ cargo fmt --check
 - Fidelity target: byte-identical observable behaviour vs util-linux `ul(1)`
   (nroff overstrike filter, terminfo capability resolution, `-i` indicated
   mode, half-line ESC 7/8/9 motion, dumb-terminal fallback).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-ul-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
