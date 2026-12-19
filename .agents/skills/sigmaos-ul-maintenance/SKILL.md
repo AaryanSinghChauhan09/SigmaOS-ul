@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ul-maintenance
-description: Maintain SigmaOS-ul (system): util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader
+description: "Maintain SigmaOS-ul (system): util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader"
 ---
 
 # SigmaOS-ul Maintenance & Parity Skill
