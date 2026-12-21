@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ul
 - **Description:** util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader
-- **Implementation:** Rust crate — 3 source file(s), ~1243 LOC
+- **Implementation:** Rust — 4 source file(s), ~1360 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
