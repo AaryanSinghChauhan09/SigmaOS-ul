@@ -4,7 +4,7 @@ util-linux ul text filter — nroff overstrike/underline filter with compiled-te
 
 ## Overview
 
-`ul` is a SigmaOS component repository. It follows the fleet-wide
+`ul` — util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
