@@ -5,7 +5,7 @@ stability = "stable"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader"
-upstream = ["util-linux ul(1)"]
+upstream = ["https://github.com/util-linux/util-linux"]
 
 [contract]
 provides = ["ul"]
