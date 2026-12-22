@@ -6,7 +6,7 @@ util-linux ul text filter
 - **Engine:** rust
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** ul
+- **Provides:** `ul`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.
