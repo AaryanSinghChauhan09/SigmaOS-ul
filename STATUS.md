@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  ul
+- Provides:  `ul`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
