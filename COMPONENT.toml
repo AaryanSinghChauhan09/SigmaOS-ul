@@ -8,7 +8,7 @@ description = "util-linux ul text filter — nroff overstrike/underline filter w
 upstream = ["https://github.com/util-linux/util-linux"]
 
 [contract]
-provides = ["ul"]
+provides = ["sigmaos-ul", "ul"]
 depends_on = []
 
 [maturity]
