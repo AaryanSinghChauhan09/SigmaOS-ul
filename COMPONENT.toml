@@ -1,5 +1,5 @@
 [component]
-name = "ul"
+name = "SigmaOS-ul"
 tier = 2
 stability = "stable"
 language = "rust"
