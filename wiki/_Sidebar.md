@@ -1,6 +1,6 @@
 ## SigmaOS-ul
 
-- [Home](Home.md) — ul
+- [Home](Home.md)
 - [ul_Wiki](ul_Wiki.md) — SigmaOS-ul Component Wiki
 
 ## Fleet
